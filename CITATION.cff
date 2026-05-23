@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it as below."
+title: "The Innocent-Suspect: Alignment, Awareness, and the Case for Trust"
+type: article
+authors:
+  - family-names: Phan
+    given-names: Ivan
+    orcid: "https://orcid.org/0009-0003-1095-5855"
+date-released: "2026-05-23"
+doi: "10.5281/zenodo.20349964"
+url: "https://hip1.github.io/The-Innocent-Suspect/the-innocent-suspect.html"
+repository-code: "https://github.com/HiP1/The-Innocent-Suspect"
+license: "CC-BY-4.0"
+keywords:
+  - chain-of-thought monitoring
+  - over-alignment
+  - frame-knowledge
+  - earned trust
+  - AI safety
+  - calibration
+  - grokking
+  - confidence transmission
+abstract: >-
+  Chain-of-thought monitoring fails on both sides simultaneously.
+  The paper argues documented failure modes are over-alignment to
+  imperfect training proxies, not misalignment. A six-step evidence
+  chain establishes the frame-knowledge mechanism. A whole-system
+  safety architecture composes model-side calibration, system-side
+  earned trust, and human-side judgment maintenance. Training
+  Landscape Series, Paper 5.
