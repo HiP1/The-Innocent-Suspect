@@ -3,7 +3,7 @@
 **Author:** Ivan Phan
 **Affiliation:** Independent Researcher
 **ORCID:** 0009-0003-1095-5855
-**DOI:** [10.5281/zenodo.20349964](https://doi.org/10.5281/zenodo.20349964)
+**DOI:** [10.5281/zenodo.25824528](https://doi.org/10.5281/zenodo.25824528)
 **Date:** May 2026 (updated December 2026)
 **Licence:** CC BY 4.0
 **Series:** The Training Landscape, Paper 5. Previous: [Uncertainty Collapse](https://hip1.github.io/Uncertainty-Collapse/uncertainty-collapse.html) (Paper 1, DOI: [10.5281/zenodo.19482051](https://doi.org/10.5281/zenodo.19482051)), [The Judgment Paradox](https://hip1.github.io/The-Judgment-Paradox/the-judgment-paradox.html) (Paper 2, DOI: [10.5281/zenodo.19594378](https://doi.org/10.5281/zenodo.19594378)), [The Tunnel Pipeline](https://hip1.github.io/The-Tunnel-Pipeline/the-tunnel-pipeline.html) (Paper 3, DOI: [10.5281/zenodo.19804186](https://doi.org/10.5281/zenodo.19804186)), [The Verification Theatre](https://hip1.github.io/The-Verification-Theatre/the-verification-theatre.html) (Paper 4, DOI: [10.5281/zenodo.20091382](https://doi.org/10.5281/zenodo.20091382))
